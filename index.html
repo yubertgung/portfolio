@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23fff'/%3E%3Cstop offset='1' stop-color='%23b9b9b6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0a'/%3E%3Crect x='2.5' y='2.5' width='59' height='59' rx='12' fill='none' stroke='%23fff' stroke-opacity='.28' stroke-width='1.5'/%3E%3Cpath fill='url(%23g)' d='M19 13L24.5 7L30 13V51L24.5 57L19 51Z M11 20L19 13V21Z M11 44L19 51V43Z M30 27L44 13L48 17L30 37Z M49 6L56 13L49 20L42 13Z M30 37L44 51L48 47L30 27Z M49 58L56 51L49 44L42 51Z'/%3E%3C/svg%3E">
-<title>Кирилл — создаю современные сайты для бизнеса</title>
-<meta name="description" content="Кирилл, веб-разработчик. Лендинги и сайты-визитки под ключ, быстро и с AI-технологиями.">
+<title>Кирилл — сайты для юристов, экспертов и школ</title>
+<meta name="description" content="Кирилл, веб-разработчик. Лендинги и сайты-визитки для юристов, экспертов и школ: готово за 3–5 дней.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
@@ -65,9 +65,10 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 
 /* ===== Главный экран ===== */
 .hero{min-height:100svh;display:flex;align-items:center;padding:110px 0 72px}
-.hero h1{font-family:'Unbounded',sans-serif;font-weight:600;font-size:clamp(2.2rem,7.2vw,5.6rem);line-height:1.04;letter-spacing:-.03em;max-width:13ch}
+.hero h1{font-family:'Unbounded',sans-serif;font-weight:600;font-size:clamp(2rem,6vw,4.4rem);line-height:1.08;letter-spacing:-.03em;max-width:19ch}
 .hero p{max-width:52ch;margin:28px 0 44px;color:var(--muted);font-size:clamp(1.02rem,2vw,1.25rem)}
 .hero p b{color:var(--ink);font-weight:600}
+.hero__cta{display:flex;flex-wrap:wrap;gap:12px}
 .hero h1,.hero p,.hero .btn{opacity:0;transform:translateY(22px);animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
 .hero p{animation-delay:.15s}.hero .btn{animation-delay:.3s}
 @keyframes up{to{opacity:1;transform:none}}
@@ -115,6 +116,23 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .ctrl svg{width:20px;height:20px}
 .ctrl output{min-width:58px;text-align:center;font-weight:600;font-size:.92rem}
 
+/* ===== Как мы работаем ===== */
+.process,.price{padding:40px 0 70px}
+.process h2,.price h2{font-family:'Unbounded',sans-serif;font-weight:500;font-size:clamp(1.6rem,4vw,2.5rem);letter-spacing:-.02em;margin-bottom:12px}
+.lead{max-width:56ch;color:var(--muted);margin-bottom:28px}
+.steps,.plans{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}
+.step,.plan{border-radius:26px;padding:24px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.step__n{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-family:'Unbounded',sans-serif;font-size:.9rem;background:rgba(255,255,255,.92);color:#0a0a0a}
+.step h3,.plan h3{font-family:'Unbounded',sans-serif;font-weight:500;font-size:1rem;line-height:1.3;letter-spacing:-.01em}
+.step p,.plan p{color:var(--muted);font-size:.95rem}
+.plan__price{font-family:'Unbounded',sans-serif;font-weight:600;font-size:1.6rem;letter-spacing:-.02em}
+.plan__term{font-size:.85rem;font-weight:600;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.12)}
+.plan .btn{margin-top:auto}
+.plan p{flex:1}
+.agency{margin-top:40px;border-radius:30px;padding:32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.agency h3{font-family:'Unbounded',sans-serif;font-weight:500;font-size:clamp(1.15rem,2.6vw,1.5rem);letter-spacing:-.01em;margin-bottom:8px}
+.agency p{max-width:58ch;color:var(--muted)}
+
 /* ===== Контакты ===== */
 .contact{padding:80px 0 40px;text-align:center}
 .contact h2{font-family:'Unbounded',sans-serif;font-weight:500;font-size:clamp(1.6rem,4.6vw,3rem);letter-spacing:-.02em;margin-bottom:32px}
@@ -137,6 +155,9 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .lb__bar output{min-width:58px;text-align:center;font-weight:600;font-size:.92rem}
 .lb__x{position:absolute;top:16px;right:16px}
 .lb.single .lb__bar{display:none}
+.lb__cap{max-width:70ch;margin-inline:auto;padding:0 8vw;text-align:center;color:var(--muted);font-size:.95rem}
+.lb__cap:empty{display:none}
+.lb__cap b{display:block;color:var(--ink);font-weight:600;margin-bottom:2px}
 
 /* ===== Телефон ===== */
 @media (max-width:700px){
@@ -167,6 +188,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 <header class="bar glass">
   <div class="bar__me"><span class="bar__ava">К</span>Кирилл</div>
   <a class="nav" href="#works">Работы</a>
+  <a class="nav" href="#price">Цены</a>
   <a class="nav" href="#contacts">Контакты</a>
   <a class="btn btn--solid btn--sm" href="https://t.me/Yavseipal" target="_blank" rel="noopener">Написать</a>
 </header>
@@ -174,9 +196,12 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 <main>
   <section class="hero">
     <div class="wrap">
-      <h1>Создаю современные сайты для бизнеса</h1>
-      <p>Я <b>Кирилл</b>, веб-разработчик. Дизайн и вёрстку делаю сам, а рутину отдаю AI-технологиям. Поэтому сайт готов за дни, а не за месяцы, и выглядит дорого.</p>
-      <a href="#works" class="btn btn--solid">Смотреть работы</a>
+      <h1>Сайты для юристов, экспертов и школ</h1>
+      <p>Я <b>Кирилл</b>, веб-разработчик. Делаю лендинги и сайты-визитки под ключ: дизайн и вёрстку делаю сам, а рутину отдаю AI. Поэтому сайт готов за 3–5 дней, а не за месяцы, и выглядит дорого.</p>
+      <div class="hero__cta">
+        <a href="#works" class="btn btn--solid">Смотреть работы</a>
+        <a href="https://t.me/Yavseipal" class="btn glass" target="_blank" rel="noopener">Обсудить сайт</a>
+      </div>
     </div>
   </section>
 
@@ -192,6 +217,59 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
         <button id="prev" aria-label="Предыдущая работа"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
         <output id="count">1 / 12</output>
         <button id="next" aria-label="Следующая работа"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Как мы работаем -->
+  <section class="process" id="process">
+    <div class="wrap">
+      <h2>Как мы работаем</h2>
+      <ol class="steps">
+        <li class="step glass"><span class="step__n">1</span><h3>Обсуждаем задачу</h3><p>Вы рассказываете о себе, клиентах и о том, что должен делать сайт. Всё в переписке, созвон не нужен.</p></li>
+        <li class="step glass"><span class="step__n">2</span><h3>Делаю дизайн и вёрстку</h3><p>Собираю сайт в вашем стиле и показываю результат. Вы говорите, что поправить.</p></li>
+        <li class="step glass"><span class="step__n">3</span><h3>Запускаю сайт</h3><p>Подключаю домен и хостинг, проверяю сайт на телефоне и на компьютере.</p></li>
+        <li class="step glass"><span class="step__n">4</span><h3>Поддерживаю</h3><p>Дальше правлю тексты и фото по запросу или передаю сайт вам.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Цены: поменяй суммы и сроки под себя -->
+  <section class="price" id="price">
+    <div class="wrap">
+      <h2>Цены</h2>
+      <p class="lead">Точная цена зависит от задачи. Ниже ориентиры, итог назову после короткого обсуждения.</p>
+      <div class="plans">
+        <article class="plan glass">
+          <h3>Сайт-визитка</h3>
+          <span class="plan__price">от 8 000 ₽</span>
+          <span class="plan__term">3–5 дней</span>
+          <p>Короткая страница: кто вы, чем занимаетесь, как с вами связаться. Подходит специалисту, который только выходит в интернет.</p>
+          <a class="btn btn--sm glass" href="https://t.me/Yavseipal" target="_blank" rel="noopener">Заказать визитку</a>
+        </article>
+        <article class="plan glass">
+          <h3>Лендинг</h3>
+          <span class="plan__price">от 15 000 ₽</span>
+          <span class="plan__term">5–7 дней</span>
+          <p>Несколько блоков: услуги, отзывы, цены, форма заявки или кнопки мессенджеров. Хорошо выглядит на телефоне.</p>
+          <a class="btn btn--sm glass" href="https://t.me/Yavseipal" target="_blank" rel="noopener">Заказать лендинг</a>
+        </article>
+        <article class="plan glass">
+          <h3>Поддержка сайта</h3>
+          <span class="plan__price">от 1 000 ₽ / мес</span>
+          <span class="plan__term">по запросу</span>
+          <p>Правки текстов и фото, продление домена и хостинга, мелкие доработки. Не нужно искать, кто это сделает.</p>
+          <a class="btn btn--sm glass" href="https://t.me/Yavseipal" target="_blank" rel="noopener">Подключить</a>
+        </article>
+      </div>
+
+      <!-- Для агентств и маркетологов -->
+      <div class="agency glass">
+        <div>
+          <h3>Работаю с агентствами и маркетологами</h3>
+          <p>Нужен исполнитель для сайтов ваших клиентов? Беру лендинги и сайты-визитки на субподряд: без моего имени на странице, с фиксированной ценой и сроком.</p>
+        </div>
+        <a class="btn btn--solid" href="https://t.me/Yavseipal" target="_blank" rel="noopener">Предложить проект</a>
       </div>
     </div>
   </section>
@@ -214,6 +292,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Просмотр работы">
   <button class="lb__x" id="lbX" aria-label="Закрыть"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   <div class="lb__strip" id="lbStrip"></div>
+  <p class="lb__cap" id="lbCap"></p>
   <div class="lb__bar">
     <button id="lbPrev" aria-label="Назад"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
     <output id="lbCount">1 / 1</output>
@@ -230,13 +309,15 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
    gallery — ЛЕНТА: список картинок, которые откроются по клику на обложку.
              Добавляй сколько угодно: ['img/a-1.jpg','img/a-2.jpg', ...]
              Если gallery не указан — откроется одна обложка.
+   note    — короткая подпись, видна при просмотре ленты: что за задача, срок, результат
+             (напр. 'Задача: заявки из WhatsApp. Срок: 3 дня.')
    review  — скриншот отзыва. Если отзыва нет (поле '' или файла нет),
              рамка отзыва в карточке просто не показывается.
    ============================================================ */
 const WORKS=[
-  {title:'Лендинг для Инженера-сметчика',     url:'https://smetchik-rus.ru',        img:'img/SM-1.png',   gallery:['img/SM-1.png','img/SM-2.png','img/SM-3.png','img/SM-4.png','img/SM-5.png'], review:'img/SM-R.png'},
+  {title:'Лендинг для Инженера-сметчика',     url:'https://smetchik-rus.ru',        img:'img/SM-1.png',   gallery:['img/SM-1.png','img/SM-2.png','img/SM-3.png','img/SM-4.png','img/SM-5.png'], review:'img/SM-R.png', note:'Сайт-визитка в синих и серых тонах, кнопки звонка и WhatsApp для быстрой связи.'},
   {title:'Лендинг для Академии иностранных языков',   url:'https://victorylingoacademy.online',     img:'img/VIK-1.png',   gallery:['img/VIK-1.png','img/VIK-2.png','img/VIK-3.png','img/VIK-4.png','img/VIK-5.png','img/VIK-6.png'], review:'img/VIK-R.png'},
-  {title:'Лендинг для юриста по банкротству',   url:'https://zarinabankrotstvo.ru',  img:'img/ZR-1.png', gallery:['img/ZR-1.png','img/ZR-2.png','img/ZR-3.png','img/ZR-4.png','img/ZR-5.png'], review:'img/ZR-R.png'},
+  {title:'Лендинг для юриста по банкротству',   url:'https://zarinabankrotstvo.ru',  img:'img/ZR-1.png', gallery:['img/ZR-1.png','img/ZR-2.png','img/ZR-3.png','img/ZR-4.png','img/ZR-5.png'], review:'img/ZR-R.png', note:'Светлый деловой стиль, синий и золотой акценты, связь через WhatsApp и Telegram.'},
   {title:'Лендинг для юриста в сфере недвижимости',       url:'',    img:'img/AF-1.png',       gallery:['img/AF-1.png','img/AF-2.png','img/AF-2.png','img/AF-3.png','img/AF-4.png'], review:''},
   /* Свободные слоты: впиши название, ссылку и картинки */
   {title:'Сайт продажи курсов', url:'', img:'img/BF-1.png',       gallery:['img/BF-1.png','img/BF-2.png','img/BF-3.png','img/BF-4.png','img/BF-5.png','img/BF-6.png','img/BF-7.png','img/BF-8.png','img/BF-9.png','img/BF-10.png'],  review:'img/review-5.jpg'},
@@ -298,6 +379,7 @@ const closeLb=()=>{lb.classList.remove('open');document.body.style.overflow=''};
 document.getElementById('lbX').onclick=closeLb;
 lb.addEventListener('click',e=>{if(!e.target.closest('img,button,.slide__empty'))closeLb()});
 
+const lbCap=document.getElementById('lbCap');
 const slides=()=>[...strip.children];
 function current(){
   const c=strip.scrollLeft+strip.clientWidth/2;let best=0,bd=1e9;
@@ -316,6 +398,7 @@ function openGallery(w){
   const list=(w.gallery&&w.gallery.length)?w.gallery:[w.img];
   strip.innerHTML='';
   lb.classList.add('open');document.body.style.overflow='hidden';
+  lbCap.innerHTML=`<b>${w.title}</b>${w.note||''}`;
   Promise.all(list.map(src=>new Promise(r=>{
     const im=new Image();im.onload=()=>r({src,ok:true});im.onerror=()=>r({src,ok:false});im.src=src;
   }))).then(res=>{
